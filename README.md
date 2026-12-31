@@ -1,26 +1,36 @@
-# Oi, eu sou o Mario
+# Mario Toda Ribeiro
 
-Moro em Fortaleza e trabalho com tecnologia. Já fui o único responsável pela TI de um escritório pequeno, já desenvolvi em equipe um módulo de ERP de construção civil e, no meio do caminho, aprendi a operar negócio de verdade vendendo bolo e torta salgada com minha esposa.
+Desenvolvedor de soluções digitais em Fortaleza, CE. Trabalho com sistemas, sites, APIs, automações e dados, do problema ao produto no ar, na stack que o problema pede.
 
-É dessa mistura que eu gosto: problema real, gente operando, e software que resolve sem complicar a vida de quem usa.
+Uso IA e agentes no processo inteiro. Pra mim isso já é o mínimo de quem desenvolve hoje, mas não entrego o que não entendo: reviso, testo e confiro o resultado antes de considerar pronto.
 
-Hoje meu foco é Python com FastAPI e PostgreSQL, sem largar o resto que já usei: Node, TypeScript, Ruby on Rails, SQL, Docker, automação e dados. Uso IA e agentes no processo inteiro, porque pra mim isso já é o mínimo, mas reviso, testo e entendo o que entrego. Sucesso, pra mim, é consequência do processo.
+## Stack
 
-## O que anda por aqui
+- **Back-end e APIs:** Python, FastAPI, Node.js, TypeScript, Ruby on Rails, APIs REST
+- **Dados:** SQL, PostgreSQL, modelagem de dados, Power BI, Excel
+- **Front-end:** JavaScript, HTML5, CSS3
+- **Ferramentas:** Git, GitHub, Docker, Linux, testes automatizados
 
-- [compras-estoque](https://github.com/MarioToda/compras-estoque): sistema de compras e estoque, projeto central do meu plano de estudos de 12 semanas. Regra de negócio de verdade, estoque que nunca fica negativo, recebimento que não duplica, trilha de quem mexeu no quê.
-- [draft-inteligente-lol](https://github.com/MarioToda/draft-inteligente-lol): ideia minha, assistente de draft de League of Legends que cruza meta, counter e a pool de quem vai jogar. Porque counter perfeito que o jogador não sabe executar não serve pra nada.
-- [encomendas-cli](https://github.com/MarioToda/encomendas-cli): CLI em Rust pra controlar encomendas. Projeto pequeno, feito pra conhecer a linguagem resolvendo um problema da minha rotina.
-- [portfólio](https://mariotoda.github.io): minha página, com trajetória e contato.
+## Projetos
 
-## Um pouco da trajetória
+**[Compras e Estoque](https://github.com/MarioToda/compras-estoque)** é o projeto central do meu plano de estudos de 12 semanas: API em Python, FastAPI e PostgreSQL, com testes e Docker. As regras são de operação real, estoque que nunca fica negativo, recebimento que não duplica quando confirmado duas vezes, quem pede não aprova o próprio pedido.
 
-No Grupo Bergano trabalhei como desenvolvedor Ruby on Rails júnior num ERP interno de construção civil, em equipe, em todas as etapas do módulo de Compras e Suprimentos. Na Daito Soluções, trabalho informal e intermitente, eu era quem resolvia TI quando estava lá: site, suporte, controles, orçamento, planilha, o que aparecesse.
+**[Draft Inteligente LoL](https://github.com/MarioToda/draft-inteligente-lol)** é uma ideia minha que estou tirando do papel: assistente de draft de League of Legends que cruza meta, counter de rota, resposta ao conjunto inimigo e o histórico de quem vai jogar. O ponto é simples, counter perfeito que o jogador não sabe executar não serve pra nada, então o sistema sugere também a melhor opção dentro da pool da pessoa.
 
-Antes disso passei por logística, restaurante e confeitaria. Não é enfeite no currículo, é de onde vem minha noção de operação.
+**[encomendas-cli](https://github.com/MarioToda/encomendas-cli)** é uma CLI em Rust pra controlar encomendas, fila por prazo e prioridade, baixa de entrega e estatísticas. Fiz pra conhecer a linguagem resolvendo um problema da minha rotina de vendas.
+
+## Trajetória
+
+No Grupo Bergano fui desenvolvedor Ruby on Rails júnior num ERP interno de construção civil, atuando em equipe em todas as etapas do módulo de Compras e Suprimentos, da modelagem ao front-end.
+
+Na Daito Soluções, trabalho informal e intermitente, eu era o único responsável pela TI quando estava lá: site institucional, suporte, perfil no Google, controles administrativos, orçamentos e planilhas. Começou como favor e foi ficando, então acumulei de tudo um pouco.
+
+Antes da TI passei por logística em centro de distribuição, restaurante e, hoje, negócio próprio de confeitaria com minha esposa. É de onde vem minha noção de operação, e é o que me faz pensar em quem vai usar o sistema antes de pensar no código.
 
 Sou técnico em Informática, cursei quatro semestres de Engenharia de Computação na UFMT e planejo retomar o ensino superior em tecnologia.
 
-Estou aberto a boas oportunidades em desenvolvimento, dados, automação e suporte de TI. Presencial em Fortaleza é onde rendo melhor, mas híbrido e remoto também funcionam.
+## Contato
 
-[LinkedIn](https://www.linkedin.com/in/mariotodaribeiro) · mariotoda098@gmail.com
+Aberto a boas oportunidades em desenvolvimento, dados, automação e suporte de TI. Presencial em Fortaleza é onde rendo melhor, híbrido e remoto também funcionam.
+
+[Portfólio](https://mariotoda.github.io) · [LinkedIn](https://www.linkedin.com/in/mariotodaribeiro) · mariotoda098@gmail.com
